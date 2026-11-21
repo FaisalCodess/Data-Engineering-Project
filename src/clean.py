@@ -54,8 +54,8 @@ def fill_text_columns(df):
     df["capital"] = df["capital"].fillna(df["name_common"])
     df["borders"] = df["borders"].fillna("No borders")
     df["subregion"] = df["subregion"].fillna(df["region"])
-    df["currencies"] = df["currencies"].fillna(df["currencies"].mode()[0])
-    df["languages"] = df["languages"].fillna(df["languages"].mode()[0])
+    df["currencies"] = df["currencies"].fillna("No currency")
+    df["languages"] = df["languages"].fillna("No languages")
     return df
 
 
